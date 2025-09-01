@@ -152,7 +152,7 @@ const Portfolio = () => {
             </div>
           </div>
 
-          <h1 className="text-7xl lg:text-9xl font-black mb-8 leading-none">
+          <h1 className="text-6xl lg:text-8xl font-black mb-8 leading-none">
             <span className="block bg-gradient-to-r from-purple-400 via-pink-400 to-purple-600 bg-clip-text text-transparent">Shrouk</span>
             <span className="block text-white mt-0">Mostafa Ahmed</span>
           </h1>
