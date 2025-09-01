@@ -421,8 +421,7 @@ const Portfolio = () => {
                 <span className="text-gray-300 text-sm">LinkedIn</span>
               </a>
 
-              {/* ⚠️ عدّلي رابط GitHub ليبقى بدون مسافات: مثال https://github.com/YourUser */}
-              <a href="https://github.com/YourUser" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-6 bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl rounded-2xl border border-white/20 hover:scale-105 transition-all duration-300">
+              <a href="https://github.com/ShroukMostafaAhmed" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-6 bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl rounded-2xl border border-white/20 hover:scale-105 transition-all duration-300">
                 <Github className="w-8 h-8 text-gray-400 mb-3" />
                 <span className="text-gray-300 text-sm">GitHub</span>
               </a>
