@@ -320,7 +320,7 @@ const Portfolio = () => {
             </div>
             <div className="text-center">
               <div className="text-4xl font-black bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent mb-2">
-                1+
+                2
               </div>
               <div className="text-sm text-gray-400">Years Experience</div>
             </div>
